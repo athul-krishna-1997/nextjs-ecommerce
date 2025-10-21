@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
+import { text } from "stream/consumers";
 
 export default function Footer() {
     useEffect(()=>{
@@ -13,6 +14,6 @@ export default function Footer() {
     
   console.log("Display Footer");
 
-  return <div>Footer</div>
+  return <div style={{height:"200px", backgroundColor:"yellow", fontSize:"100px"}} >Footer</div>
   
 }
