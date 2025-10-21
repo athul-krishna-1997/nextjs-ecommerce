@@ -14,15 +14,7 @@ export default function ProductCard(props: any) {
     setSelectedProduct(prod);
   };
 
-  // const navigationWithFilter = () => {
-  //   let searchParams = '';
-  //   if(price != null){
-  //       searchParams = searchParams + 'price-from' + 10;
-  //     } if(rating){
-  //       searchParams = searchParams + '&rating=' + 4;
-  //     }
-  //     router.push('/products?'+ searchParams)
-  // }
+  
 
   return (
     <div className="border">
@@ -35,7 +27,7 @@ export default function ProductCard(props: any) {
         </div>
       </Link>
       <button 
-        className="btn btn-primary w-100 mb-2"
+        className="btn btn-secondary"
         onClick={() => {
           router.push(`/products/${prod.id}`, {
             scroll: false,

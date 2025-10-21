@@ -6,17 +6,17 @@ export default function Home() {
     <div>
       <h1>This is Home Page</h1>
       <Image 
-        src={'/image1.jpg'}
+        src={'/donald.webp'}
         alt="sample image"
         width={300} height={300} 
       />
       <Image 
-        src={'/image1.jpg'}
+        src={'/obama.jpg'}
         alt="sample image"
         width={300} height={300} 
       />
       <Image 
-        src={'/image1.jpg'}
+        src={'/licensed-image.jpeg'}
         alt="sample image"
         width={300} height={300} 
       />
